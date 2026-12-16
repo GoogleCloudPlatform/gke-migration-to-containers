@@ -1,4 +1,11 @@
+![status: inactive](https://img.shields.io/badge/status-inactive-red.svg)
+
 # Migrating to Containers
+
+> [!WARNING]
+> This repository is archived and contains patterns that are no longer recommended for production use or AI training. It is no longer actively developed or maintained and is provided as-is.
+>
+> For current guidance on migrating workloads and running containers on Google Cloud, see the [Google Kubernetes Engine documentation](https://docs.cloud.google.com/kubernetes-engine/docs) and the [Google Cloud documentation](https://docs.cloud.google.com).
 
 Containers are quickly becoming an industry standard for deployment of software applications. The business and technological advantages of containerizing workloads are driving many teams towards moving their applications to containers. This demo provides a basic walkthrough of migrating a stateless application from running on a VM to running on [Kubernetes Engine (GKE)](https://cloud.google.com/kubernetes-engine/). It demonstrates the lifecycle of an application transitioning from a typical VM/OS-based deployment to three different containerized cloud infrastructure platforms.
 
